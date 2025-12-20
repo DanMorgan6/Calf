@@ -1,20 +1,19 @@
 
-# Calf Rehab Tracker – PWA + Coach Dashboard
+# Calf Rehab Tracker — GitHub Pages READY (FINAL)
 
-## Features
-- Installable PWA (iOS / Android)
-- Athlete rehab tracker
-- Coach dashboard (multi-athlete overview)
-- Supabase sync (optional)
-- GitHub Pages ready
+## What is fixed
+- ✅ HashRouter (no blank page on GitHub Pages)
+- ✅ Correct Vite base (/Calf/)
+- ✅ PWA install support
+- ✅ Coach dashboard route
+- ✅ gh-pages deploy configured
 
 ## Run locally
 npm install
 npm run dev
 
-## Deploy
+## Deploy to GitHub Pages
 npm run deploy
 
-## PWA install
-- Android: Chrome → Install App
-- iOS: Safari → Share → Add to Home Screen
+Live URL:
+https://danmorgan6.github.io/Calf/
