@@ -1,9 +1,1 @@
-body{
-  margin:0;
-  font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-  background:#eef2ff;
-  color:#111827;
-}
-*{box-sizing:border-box;}
-a{color:inherit;}
-button{font-family:inherit;}
+body{margin:0;font-family:system-ui;background:#eef2ff;}
